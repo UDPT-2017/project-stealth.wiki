@@ -1,1 +1,1 @@
-# **Thông báo cỗi như 404,..4,..**
+# **Thông báo các lỗi như 404,..**
