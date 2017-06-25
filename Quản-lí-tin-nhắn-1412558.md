@@ -12,10 +12,12 @@ _**Yêu cầu**_: Bắt buộc người dùng đăng nhập để vào trang qu�
 
                         ###  Lấy thông tin Facebook cho đăng nhập
 
-2. Quản lí hộp thư đến
-3. Quản lí hộp thư đi
-4. Soạn và gởi tin nhắn
-5. Kết bạn và hủy bạn
+2. Quản lí tin nhắn
+ - Bắt buộc người dùng đã đăng nhập mới thực hiện được chức các chức năng bên dưới.
+ - Xem nội dung hộp thư đến của mình(người gửi, thời gian gửi...).
+ - Gửi tin nhắn của mình cho các users là bạn của người dùng.
+ - Xem lại các tin nhắn đã gửi
+3. Hiển thị danh sách người dùng trong hệ thống, cho phép kết bạn hoặc hủy kết bạn
 
 
 [Hình minh họa](https://github.com/UDPT-2017/project-stealth/blob/master/demos1.gif)
