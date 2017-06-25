@@ -1,0 +1,13 @@
+**# QUẢN LÍ TIN NHẮN**
+
+_**Yêu cầu**_: Bắt buộc người dùng đăng nhập để vào trang quản lí tin nhắn của mình
+***
+
+**Tính năng**:
+1. Cho phép Login bằng tài khoản Facebook
+2. Quản lí hộp thư đến
+3. Quản lí hộp thư đi
+4. Soạn và gởi tin nhắn
+5. Kết bạn và hủy bạn
+
+
