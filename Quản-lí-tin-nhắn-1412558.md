@@ -8,7 +8,7 @@ _**Yêu cầu**_: Bắt buộc người dùng đăng nhập để vào trang qu�
  - Khi người dùng lần đầu chọn login bằng facebook, sẽ được chuyển đến route để liên kết fb của người đó với ứng dụng.
  - Sau khi người dùng chấp nhận, hệ thống sẽ lấy thông tin người dùng(địa chỉ facebook, tên hiển thị, avatar...) lưu vào database
  - Các lần sau khi đăng nhập passport fb sẽ chứng thực và không ghi lại thông tin xuống database
-![Passport config](https://github.com/UDPT-2017/project-stealth/blob/master/passport.JPG)
+![Passport config](http://i.imgur.com/SfGL7cA.png)
 
                         ###  Lấy thông tin Facebook cho đăng nhập
 
