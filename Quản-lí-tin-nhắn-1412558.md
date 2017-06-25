@@ -11,5 +11,8 @@ _**Yêu cầu**_: Bắt buộc người dùng đăng nhập để vào trang qu�
 5. Kết bạn và hủy bạn
 
 
+[Hình minh họa](https://github.com/UDPT-2017/project-stealth/blob/master/demos1.gif)
+
+
 
 
